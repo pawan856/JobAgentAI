@@ -1,4 +1,7 @@
 import asyncio
+from dotenv import load_dotenv
+
+load_dotenv()
 
 from jobber_fsm.core.agent.browser_nav_agent import BrowserNavAgent
 from jobber_fsm.core.agent.planner_agent import PlannerAgent

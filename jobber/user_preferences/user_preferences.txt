@@ -1,26 +1,25 @@
-Personal Info:
-First Name: Nischal
-Last Name: Jain
-Date of birth: 
-Pronouns: He/Him
+FirstName=Pawan
+LastName=Kumar Singh
+Pronouns=He/Him
+DateOfBirth=
 
-Email: 
-Expeted Salary: 5000000
-Occupation: Data Engineer
-Address: Indiranagr, Bengaluru
-Phone Number: 
-LinkedIn - https://linkedin.com/in/nischalj10
+Email=p1singh.sde@gmail.com
+PhoneNumber=+91 8090642038
 
+LinkedIn=https://www.linkedin.com/in/pawan-kumar-singh-688055208/
 
-Here are some of my preferences:
-Shopping Preferences: www.amazon.com
-Favorite news source: www.thehindu.com
-Favorite flight booking site to use with every flight related query: https://www.google.com/travel/flightsno
-Resume File to Upload Path = /Users/namanjain/Downloads/DummyResume.pdf
-My best project - checkout headless-ollama on google
+Occupation=.NET Backend Developer
+YearsOfExperience=3
+PrimarySkills=C#, ASP.NET Core, Web API, SQL Server, Angular, Docker, AWS
+CloudExperience=Yes
+MicroservicesExperience=Yes
+DomainExperience=Logistics, Government Platforms (PM GatiShakti / ULIP)
 
+ExpectedSalary=As per market standards
+CurrentAddress=Gurugram, India
+OpenToCommute=Yes
+WorkAuthorization=India
 
-I am comfortable commuting to office.
-I have 4 years of experience in TypeScript, Node Js, Nextjs.
-I have work authorization for working in the USA.
-I have experience in cloud infrastructure, data warheouses.
+ResumePath=D:\Pawan_agent\Pawan(8090642038).pdf
+
+BestProject=Enterprise Hotel Management System (ASP.NET Core 8, CQRS, Docker, AWS)

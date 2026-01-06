@@ -1,0 +1,9 @@
+FullName=Pawan Kumar Singh
+Email=p1singh.sde@gmail.com
+Phone=+91 8090642038
+LinkedIn=https://www.linkedin.com/in/pawan-kumar-singh-688055208/
+ExpectedSalary=As per market standards
+CurrentAddress=Gurugram, India
+YearsOfExperience=3
+JobRole=.NET Backend Developer
+ResumePath=D:\Pawan_agent\Pawan(8090642038).pdf
